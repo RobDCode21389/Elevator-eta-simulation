@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Elevator Demo</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <div class="panel">
+
+    <div id="screen-select">
+      <h2>Select your deck</h2>
+
+        <!-- Deck Buttons Grid -->
+      <div class="deck-grid">
+        <button data-deck="18">18</button>
+        <button data-deck="17">17</button>
+        <button data-deck="16">16</button>
+        <button data-deck="15">15</button>
+                                        <!-- Missing 13 Floor Cause thats the floor I start on-->
+        <button data-deck="14">14</button>
+        <button data-deck="12">12</button>
+        <button data-deck="11">11</button>
+        <button data-deck="10">10</button>
+
+        <button data-deck="9">9</button>
+        <button data-deck="8">8</button>
+        <button data-deck="7">7</button>
+        <button data-deck="6">6</button>
+
+        <button data-deck="5">5</button>
+        <button data-deck="4">4</button>
+        <button data-deck="3">3</button>
+        <button data-deck="2">2</button>
+      </div>
+    </div>
+
+    <!-- Result Screen -->
+    <div id="screen-result" class="hidden" aria-live="polite">
+      <h2>Proceed to Elevator</h2>
+      <p id="elevatorText"></p>
+      <p id="etaText"></p>
+      <button id="doneBtn">Done</button>
+    </div>
+
+  </div>
+
+  <!-- Main JavaScript File -->
+  <script src="main.js"></script>
+</body>
+</html>
+
+<!-- This is a demo of an elevator ETA system. 
+  The system calculates the estimated time of arrival for an elevator based on the selected floor. 
+  If you looking for the 13th floor, it was skipped to simulate a real-world scenario where the 13th floor is often omitted in some buildings. -->

@@ -1,0 +1,68 @@
+* {
+  box-sizing: border-box;
+  font-family: "Segoe UI", system-ui, sans-serif;
+}
+
+body {
+  background: #275693;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.panel {
+  background: #0c1f31;
+  color: white;
+  padding: 24px;
+  border-radius: 12px;
+  width: 320px;
+  text-align: center;
+}
+
+h2 { /* -- Header Style -- */
+  font-size: 28px;
+  margin-bottom: 33px;
+}
+
+.deck-grid { /* -- Grid for Deck Buttons -- */
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+}
+
+.deck-grid button { /* -- Deck Button Style -- */
+  padding: 16px;
+  font-size: 22px;
+  font-weight: bolder;
+  background: transparent;
+  color: white;
+  border: 2px solid #d5c1c1;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.deck-grid button:hover {
+  background: #388bfd;
+}
+
+.hidden {
+  display: none;
+}
+
+/* -- Button done Style -- */
+#doneBtn {
+  margin-top: 20px;
+  padding: 12px;
+  width: 55%;
+  font-size: 16px;
+  font-weight: 700;
+  background: #388bfd;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+#doneBtn:hover {
+  background: #1c6ef2;
+}
